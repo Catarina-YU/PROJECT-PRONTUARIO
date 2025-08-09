@@ -1,0 +1,5 @@
+DB_USER=root
+DB_PASSWORD=
+DB_PORT=3306
+DB_ADDRESS=localhost
+DB_NAME=project_catarina
